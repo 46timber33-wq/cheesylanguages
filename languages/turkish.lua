@@ -251,7 +251,7 @@ return {
 	["Allowed Entities"] =   "İzin verilen varlıklar",
 	["Only show ESP for selected entities (leave empty to show all)"] =   "ESP'yi yalnızca seçili varlıklar için göster (hepsini göstermek için boş bırak)",
 	["ESP Fade"] =   "ESP solma",
-	["Enables smooth fading effect on ESP highlights"] =   "ESP vurgularında yumuşak solma efekti etkinleştirir",
+	["Enables smooth fading effect on ESP highlights"] =   "ESP vurgularında yumuşak solma efekti etkinleştircek",
 	["Fade Time"] =   "Solma süresi",
 	["Enable Arrows"] =   "Okları etkinleştir",
 	["Shows arrows that point to off-screen objects"] =   "Ekran dışı nesneleri gösteren okları gösterir",
